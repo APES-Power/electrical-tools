@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Instalador de Electrical Tools (lo usa crear-msi.sh con wixl; los demás archivos van en archivos.wxs).
+     UpgradeCode no debe cambiar nunca: es lo que permite que una versión nueva sustituya a la anterior. -->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="Electrical Tools" Language="1033" Codepage="1252" Version="$(var.Version)"
+           Manufacturer="Advanced Power and Electrical Systems" UpgradeCode="60c34538-c9fc-438a-a9d2-4c28e6bb755f">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited"
+             Description="Electrical Tools $(var.Version)" Manufacturer="Advanced Power and Electrical Systems" />
+    <Media Id="1" Cabinet="programa.cab" EmbedCab="yes" />
+    <MajorUpgrade DowngradeErrorMessage="Ya hay instalada una versión más nueva de Electrical Tools." />
+
+    <Icon Id="icono.ico" SourceFile="$(var.Icono)" />
+    <Property Id="ARPPRODUCTICON" Value="icono.ico" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <!-- Instalación para el usuario actual (sin permisos de administrador): %LOCALAPPDATA%\Programs -->
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="ProgramasUsuario" Name="Programs">
+        <Directory Id="INSTALLDIR" Name="Electrical Tools">
+          <Directory Id="BINDIR" Name="bin">
+            <Component Id="Ejecutable" Guid="8e7f7c85-1e74-4a3f-8196-1977ac0bff44" Win64="yes">
+              <File Id="electrical_tools.exe" Name="electrical-tools.exe" Source="$(var.Raiz)/bin/electrical-tools.exe" KeyPath="yes" />
+            </Component>
+          </Directory>
+        </Directory>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder" />
+      <Directory Id="DesktopFolder" />
+    </Directory>
+
+    <DirectoryRef Id="ProgramMenuFolder">
+      <Component Id="AccesoMenu" Guid="686f4504-85c6-49a3-bf7e-7a757d013465">
+        <Shortcut Id="AccesoMenu" Name="Electrical Tools" Description="Lista de cargas de baja tensión"
+                  Target="[BINDIR]electrical-tools.exe" WorkingDirectory="BINDIR" Icon="icono.ico" />
+        <RegistryValue Root="HKCU" Key="Software\Advanced Power and Electrical Systems\Electrical Tools" Name="menu" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="DesktopFolder">
+      <Component Id="AccesoEscritorio" Guid="9baefbc9-e2f6-486c-9044-f9ee53a552ee">
+        <Shortcut Id="AccesoEscritorio" Name="Electrical Tools" Target="[BINDIR]electrical-tools.exe"
+                  WorkingDirectory="BINDIR" Icon="icono.ico" />
+        <RegistryValue Root="HKCU" Key="Software\Advanced Power and Electrical Systems\Electrical Tools" Name="escritorio" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <Feature Id="Completa" Title="Electrical Tools" Level="1">
+      <ComponentRef Id="Ejecutable" />
+      <ComponentRef Id="AccesoMenu" />
+      <ComponentRef Id="AccesoEscritorio" />
+      <ComponentGroupRef Id="CG.Archivos" />
+    </Feature>
+  </Product>
+</Wix>

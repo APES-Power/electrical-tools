@@ -1,0 +1,1807 @@
+{
+  "canalizaciones": [
+    {
+      "bajo_vial": false,
+      "disposicion": "SUPERPUESTAS",
+      "distancia_mm": 300.0,
+      "n_bandejas": 1,
+      "nombre": "",
+      "perforada": true,
+      "profundidad_m": 0.6,
+      "reserva_pct": 30.0,
+      "riesgo_incendio": false,
+      "separacion_tubos_m": 0.0,
+      "tag": "BAND2",
+      "temperatura_c": 40.0,
+      "tipo": "BANDEJA",
+      "tubos_por_fila": 0,
+      "tubos_reserva": 0
+    },
+    {
+      "bajo_vial": false,
+      "disposicion": "SUPERPUESTAS",
+      "distancia_mm": 300.0,
+      "n_bandejas": 1,
+      "nombre": "",
+      "perforada": true,
+      "profundidad_m": 0.6,
+      "reserva_pct": 30.0,
+      "riesgo_incendio": false,
+      "separacion_tubos_m": 0.0,
+      "tag": "ZANJA1",
+      "temperatura_c": 30.0,
+      "tipo": "ENTERRADA",
+      "tubos_por_fila": 0,
+      "tubos_reserva": 0
+    }
+  ],
+  "cuadros": [
+    {
+      "baterias": [
+        {
+          "cable": {
+            "aislamiento": "XLPE",
+            "apantallado": false,
+            "armado": false,
+            "canalizaciones": [],
+            "f_agrupamiento": 1.0,
+            "libre_halogenos": true,
+            "metal": "Cu",
+            "metodo": "E",
+            "nivel": "0,6/1 kV",
+            "proteccion": "C",
+            "resistente_fuego": false,
+            "riesgo_incendio": false,
+            "temperatura": null
+          },
+          "config_fases": "3F",
+          "cos_objetivo": 0.95,
+          "diagrama": {
+            "h": 72.0,
+            "w": 200.0,
+            "x": 510.0,
+            "y": -120.0
+          },
+          "escalon_kvar": 25.0,
+          "longitud_m": 5.0,
+          "nombre": "BATERÍA DE CONDENSADORES",
+          "q_kvar": 50.0,
+          "tag": "CAP-01",
+          "tension_v": null,
+          "tipo_linea": "Unipolar"
+        }
+      ],
+      "cable": {
+        "aislamiento": "XLPE",
+        "apantallado": false,
+        "armado": false,
+        "canalizaciones": [
+          "ZANJA1"
+        ],
+        "f_agrupamiento": 1.0,
+        "libre_halogenos": true,
+        "metal": "Al",
+        "metodo": "D1",
+        "nivel": "0,6/1 kV",
+        "proteccion": "C",
+        "resistente_fuego": false,
+        "riesgo_incendio": false,
+        "temperatura": null
+      },
+      "calc_con_trafo": true,
+      "cargas": [
+        {
+          "cable": {
+            "aislamiento": "XLPE",
+            "apantallado": false,
+            "armado": false,
+            "canalizaciones": [],
+            "f_agrupamiento": 1.0,
+            "libre_halogenos": true,
+            "metal": "Cu",
+            "metodo": "F",
+            "nivel": "0,6/1 kV",
+            "proteccion": "D",
+            "resistente_fuego": true,
+            "riesgo_incendio": false,
+            "temperatura": null
+          },
+          "config_fases": "3F",
+          "cos_phi": null,
+          "ke": 0.0,
+          "ks": 1.0,
+          "ku": 1.0,
+          "longitud_m": 125.0,
+          "nombre": "Bomba PCI",
+          "p_nom_kw": 25.0,
+          "rendimiento_pct": null,
+          "tag": "PS-M-01",
+          "tag_emer": null,
+          "tipo": "MOTOR",
+          "tipo_linea": "Unipolar",
+          "zona": "PS"
+        },
+        {
+          "cable": {
+            "aislamiento": "XLPE",
+            "apantallado": false,
+            "armado": false,
+            "canalizaciones": [],
+            "f_agrupamiento": 1.0,
+            "libre_halogenos": true,
+            "metal": "Cu",
+            "metodo": "F",
+            "nivel": "0,6/1 kV",
+            "proteccion": "D",
+            "resistente_fuego": true,
+            "riesgo_incendio": false,
+            "temperatura": null
+          },
+          "config_fases": "3F",
+          "cos_phi": null,
+          "ke": 0.0,
+          "ks": 1.0,
+          "ku": 1.0,
+          "longitud_m": 127.0,
+          "nombre": "Bomba PCI",
+          "p_nom_kw": 25.0,
+          "rendimiento_pct": null,
+          "tag": "PS-M-02",
+          "tag_emer": null,
+          "tipo": "MOTOR",
+          "tipo_linea": "Unipolar",
+          "zona": "PS"
+        },
+        {
+          "cable": {
+            "aislamiento": "XLPE",
+            "apantallado": false,
+            "armado": false,
+            "canalizaciones": [],
+            "f_agrupamiento": 1.0,
+            "libre_halogenos": true,
+            "metal": "Cu",
+            "metodo": "E",
+            "nivel": "0,6/1 kV",
+            "proteccion": "C",
+            "resistente_fuego": true,
+            "riesgo_incendio": false,
+            "temperatura": null
+          },
+          "config_fases": "1F+N",
+          "cos_phi": null,
+          "ke": 0.0,
+          "ks": 1.0,
+          "ku": 1.0,
+          "longitud_m": 10.0,
+          "nombre": "Centralita PCI",
+          "p_nom_kw": 1.0,
+          "rendimiento_pct": null,
+          "tag": "PS-GEN-01",
+          "tag_emer": null,
+          "tipo": "GENERAL",
+          "tipo_linea": "Multipolar",
+          "zona": "PS"
+        }
+      ],
+      "compensacion": true,
+      "config_fases": "3F+N",
+      "diagrama": {
+        "h": 80.0,
+        "w": 660.0,
+        "x": -180.0,
+        "y": 40.0
+      },
+      "diferenciales": [],
+      "embarrado": {
+        "calcular": true,
+        "pintadas": false,
+        "pletinas_por_fase": 1,
+        "separacion_apoyos_cm": 25.0,
+        "separacion_pletinas_cm": 10.0,
+        "tcc_s": 0.5
+      },
+      "ke": 1.0,
+      "longitud_m": 20.0,
+      "nombre": "Cuadro General de Baja Tensión",
+      "subcuadros": [
+        {
+          "baterias": [],
+          "cable": {
+            "aislamiento": "XLPE",
+            "apantallado": false,
+            "armado": false,
+            "canalizaciones": [],
+            "f_agrupamiento": 1.0,
+            "libre_halogenos": true,
+            "metal": "Cu",
+            "metodo": "E",
+            "nivel": "0,6/1 kV",
+            "proteccion": "C",
+            "resistente_fuego": false,
+            "riesgo_incendio": false,
+            "temperatura": null
+          },
+          "calc_con_trafo": false,
+          "cargas": [
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [
+                  "BAND2"
+                ],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "diferencial": "ID1",
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 50.0,
+              "nombre": "Tomas de fuerza SAI Sótano",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PS-TF-01",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PS"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [
+                  "BAND2"
+                ],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "diferencial": "ID1",
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 52.0,
+              "nombre": "Tomas de fuerza SAI Sótano",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PS-TF-02",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PS"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [
+                  "BAND2"
+                ],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "diferencial": "ID2",
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 65.0,
+              "nombre": "Tomas de fuerza SAI Sótano",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PS-TF-03",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PS"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [
+                  "BAND2"
+                ],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "diferencial": "ID2",
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 70.0,
+              "nombre": "Tomas de fuerza SAI Sótano",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PS-TF-04",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PS"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [
+                  "BAND2"
+                ],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "diferencial": "ID3",
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 76.0,
+              "nombre": "Tomas de fuerza SAI Sótano",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PS-TF-05",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PS"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 25.0,
+              "nombre": "Tomas de fuerza SAI Planta Baja",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PB-TF-01",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 27.0,
+              "nombre": "Tomas de fuerza SAI Planta Baja",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PB-TF-02",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 32.0,
+              "nombre": "Tomas de fuerza SAI Planta Baja",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PB-TF-03",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 39.0,
+              "nombre": "Tomas de fuerza SAI Planta Baja",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PB-TF-04",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "ke": 1.0,
+              "ks": 1.0,
+              "ku": 0.2,
+              "longitud_m": 48.0,
+              "nombre": "Tomas de fuerza SAI Planta Baja",
+              "p_nom_kw": 3.7,
+              "rendimiento_pct": null,
+              "tag": "PB-TF-05",
+              "tag_emer": "UPS1",
+              "tipo": "FUERZA",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            }
+          ],
+          "compensacion": false,
+          "config_fases": "3F+N",
+          "diagrama": {
+            "x": -152.5,
+            "y": 290.0
+          },
+          "diferenciales": [
+            {
+              "clase": "A",
+              "selectivo": false,
+              "sensibilidad_ma": 300.0,
+              "tag": "ID1"
+            },
+            {
+              "clase": "A",
+              "selectivo": false,
+              "sensibilidad_ma": 300.0,
+              "tag": "ID2"
+            },
+            {
+              "clase": "A",
+              "selectivo": false,
+              "sensibilidad_ma": 300.0,
+              "tag": "ID3"
+            }
+          ],
+          "embarrado": {
+            "calcular": true,
+            "pintadas": false,
+            "pletinas_por_fase": 1,
+            "separacion_apoyos_cm": 25.0,
+            "separacion_pletinas_cm": 10.0,
+            "tcc_s": 0.5
+          },
+          "ke": 1.0,
+          "longitud_m": 25.0,
+          "nombre": "Cuadro SAI",
+          "sai_alimentacion": "UPS1",
+          "subcuadros": [],
+          "tag": "+CSAI",
+          "tag_emer": "UPS1",
+          "tipo": "DIST. SEC.",
+          "tipo_linea": "Multipolar",
+          "trafo": "",
+          "zona": ""
+        },
+        {
+          "baterias": [],
+          "cable": {
+            "aislamiento": "XLPE",
+            "apantallado": false,
+            "armado": false,
+            "canalizaciones": [],
+            "f_agrupamiento": 1.0,
+            "libre_halogenos": true,
+            "metal": "Cu",
+            "metodo": "E",
+            "nivel": "0,6/1 kV",
+            "proteccion": "C",
+            "resistente_fuego": false,
+            "riesgo_incendio": false,
+            "temperatura": null
+          },
+          "calc_con_trafo": false,
+          "cargas": [
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": true,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": "3F",
+              "cos_phi": null,
+              "ke": 0.0,
+              "ks": 0.5,
+              "ku": 1.0,
+              "longitud_m": 36.0,
+              "nombre": "Compresor",
+              "p_nom_kw": 35.0,
+              "rendimiento_pct": null,
+              "tag": "PS-VAR-01",
+              "tag_emer": null,
+              "tipo": "M+VARIADOR",
+              "tipo_linea": "Multipolar",
+              "zona": "PS"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": true,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": "3F",
+              "cos_phi": null,
+              "ke": 0.0,
+              "ks": 0.5,
+              "ku": 1.0,
+              "longitud_m": 38.0,
+              "nombre": "Compresor",
+              "p_nom_kw": 35.0,
+              "rendimiento_pct": null,
+              "tag": "PS-VAR-02",
+              "tag_emer": null,
+              "tipo": "M+VARIADOR",
+              "tipo_linea": "Multipolar",
+              "zona": "PS"
+            }
+          ],
+          "compensacion": false,
+          "config_fases": "3F+N",
+          "diagrama": {
+            "h": 80.0,
+            "w": 180.0,
+            "x": 200.0,
+            "y": 160.0
+          },
+          "diferenciales": [],
+          "embarrado": {
+            "calcular": true,
+            "pintadas": false,
+            "pletinas_por_fase": 1,
+            "separacion_apoyos_cm": 25.0,
+            "separacion_pletinas_cm": 10.0,
+            "tcc_s": 0.5
+          },
+          "ke": 1.0,
+          "nombre": "Cuadro General - Planta Sótano",
+          "subcuadros": [
+            {
+              "baterias": [],
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "calc_con_trafo": false,
+              "cargas": [
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": "1F+N",
+                  "cos_phi": null,
+                  "ke": 0.0,
+                  "ks": 1.0,
+                  "ku": 0.7,
+                  "longitud_m": 25.0,
+                  "nombre": "Alumbrado sala producción 1",
+                  "p_nom_kw": 1.0,
+                  "rendimiento_pct": null,
+                  "tag": "PS-AL-01",
+                  "tag_emer": null,
+                  "tipo": "ALUMB.",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": "1F+N",
+                  "cos_phi": null,
+                  "ke": 0.0,
+                  "ks": 1.0,
+                  "ku": 0.7,
+                  "longitud_m": 50.0,
+                  "nombre": "Alumbrado sala producción 2",
+                  "p_nom_kw": 1.0,
+                  "rendimiento_pct": null,
+                  "tag": "PS-AL-02",
+                  "tag_emer": null,
+                  "tipo": "ALUMB.",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": "1F+N",
+                  "cos_phi": null,
+                  "ke": 0.0,
+                  "ks": 1.0,
+                  "ku": 0.7,
+                  "longitud_m": 42.0,
+                  "nombre": "Alumbrado baño y vestuarios",
+                  "p_nom_kw": 1.0,
+                  "rendimiento_pct": null,
+                  "tag": "PS-AL-03",
+                  "tag_emer": null,
+                  "tipo": "ALUMB.",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                }
+              ],
+              "compensacion": false,
+              "config_fases": "3F+N",
+              "diagrama": {
+                "h": 80.0,
+                "w": 210.0,
+                "x": 300.0,
+                "y": 260.0
+              },
+              "diferenciales": [],
+              "embarrado": {
+                "calcular": true,
+                "pintadas": false,
+                "pletinas_por_fase": 1,
+                "separacion_apoyos_cm": 25.0,
+                "separacion_pletinas_cm": 10.0,
+                "tcc_s": 0.5
+              },
+              "ke": 1.0,
+              "nombre": "Cuadro de Alumbrado - Planta Sótano",
+              "subcuadros": [],
+              "tag": "+CA-PS",
+              "tag_emer": null,
+              "tipo": "DIST. SEC.",
+              "tipo_linea": "Multipolar",
+              "trafo": "",
+              "zona": ""
+            },
+            {
+              "baterias": [],
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "calc_con_trafo": false,
+              "cargas": [
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 80.0,
+                  "nombre": "Tomas de fuerza Sótano",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PS-TF-06",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": "3F+N",
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 85.0,
+                  "nombre": "Tomas de fuerza Sótano",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PS-TF-07",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 90.0,
+                  "nombre": "Tomas de fuerza Sótano",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PS-TF-08",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 95.0,
+                  "nombre": "Tomas de fuerza Sótano",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PS-TF-09",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 100.0,
+                  "nombre": "Tomas de fuerza Sótano",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PS-TF-10",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PS"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 80.0,
+                  "nombre": "Tomas de fuerza Planta Baja",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PB-TF-06",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PB"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 85.0,
+                  "nombre": "Tomas de fuerza Planta Baja",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PB-TF-07",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PB"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 90.0,
+                  "nombre": "Tomas de fuerza Planta Baja",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PB-TF-08",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PB"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 95.0,
+                  "nombre": "Tomas de fuerza Planta Baja",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PB-TF-09",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PB"
+                },
+                {
+                  "cable": {
+                    "aislamiento": "XLPE",
+                    "apantallado": false,
+                    "armado": false,
+                    "canalizaciones": [
+                      "BAND2"
+                    ],
+                    "f_agrupamiento": 1.0,
+                    "libre_halogenos": true,
+                    "metal": "Cu",
+                    "metodo": "E",
+                    "nivel": "0,6/1 kV",
+                    "proteccion": "C",
+                    "resistente_fuego": false,
+                    "riesgo_incendio": false,
+                    "temperatura": null
+                  },
+                  "config_fases": null,
+                  "cos_phi": null,
+                  "ke": 1.0,
+                  "ks": 1.0,
+                  "ku": 0.2,
+                  "longitud_m": 100.0,
+                  "nombre": "Tomas de fuerza Planta Baja",
+                  "p_nom_kw": 3.7,
+                  "rendimiento_pct": null,
+                  "tag": "PB-TF-10",
+                  "tag_emer": null,
+                  "tipo": "FUERZA",
+                  "tipo_linea": "Multipolar",
+                  "zona": "PB"
+                }
+              ],
+              "compensacion": false,
+              "config_fases": "3F+N",
+              "diagrama": {
+                "h": 80.0,
+                "w": 210.0,
+                "x": 300.0,
+                "y": 360.0
+              },
+              "diferenciales": [],
+              "embarrado": {
+                "calcular": true,
+                "pintadas": false,
+                "pletinas_por_fase": 1,
+                "separacion_apoyos_cm": 25.0,
+                "separacion_pletinas_cm": 10.0,
+                "tcc_s": 0.5
+              },
+              "ke": 1.0,
+              "longitud_m": 10.0,
+              "nombre": "Cuadro de fuerza - Planta sótano",
+              "subcuadros": [],
+              "tag": "+CF-PS",
+              "tag_emer": null,
+              "tipo": "DIST. SEC.",
+              "tipo_linea": "Multipolar",
+              "trafo": "",
+              "zona": ""
+            }
+          ],
+          "tag": "+CG-PS",
+          "tag_emer": null,
+          "tipo": "DIST. SEC.",
+          "tipo_linea": "Multipolar",
+          "trafo": "",
+          "zona": "PS"
+        },
+        {
+          "baterias": [],
+          "cable": {
+            "aislamiento": "XLPE",
+            "apantallado": false,
+            "armado": false,
+            "canalizaciones": [],
+            "f_agrupamiento": 1.0,
+            "libre_halogenos": true,
+            "metal": "Cu",
+            "metodo": "F",
+            "nivel": "0,6/1 kV",
+            "proteccion": "C",
+            "resistente_fuego": false,
+            "riesgo_incendio": false,
+            "temperatura": null
+          },
+          "calc_con_trafo": false,
+          "cargas": [
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": "3F",
+              "cos_phi": 1.0,
+              "ke": 0.0,
+              "ks": 1.0,
+              "ku": 0.7,
+              "longitud_m": 105.0,
+              "nombre": "Electrodo ACS",
+              "p_nom_kw": 15.0,
+              "rendimiento_pct": 100.0,
+              "tag": "PB-HVAC-01",
+              "tag_emer": null,
+              "tipo": "HVAC",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "ke": 0.0,
+              "ks": 1.0,
+              "ku": 0.7,
+              "longitud_m": 25.0,
+              "nombre": "UTA norte",
+              "p_nom_kw": 35.0,
+              "rendimiento_pct": null,
+              "tag": "PB-HVAC-02",
+              "tag_emer": null,
+              "tipo": "HVAC",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": null,
+              "cos_phi": null,
+              "ke": 0.0,
+              "ks": 1.0,
+              "ku": 0.7,
+              "longitud_m": 35.0,
+              "nombre": "UTA sur",
+              "p_nom_kw": 26.0,
+              "rendimiento_pct": null,
+              "tag": "PB-HVAC-03",
+              "tag_emer": null,
+              "tipo": "HVAC",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            },
+            {
+              "cable": {
+                "aislamiento": "XLPE",
+                "apantallado": false,
+                "armado": false,
+                "canalizaciones": [],
+                "f_agrupamiento": 1.0,
+                "libre_halogenos": true,
+                "metal": "Cu",
+                "metodo": "E",
+                "nivel": "0,6/1 kV",
+                "proteccion": "C",
+                "resistente_fuego": false,
+                "riesgo_incendio": false,
+                "temperatura": null
+              },
+              "config_fases": "3F+N",
+              "cos_phi": null,
+              "ke": 0.0,
+              "ks": 1.0,
+              "ku": 0.7,
+              "longitud_m": 75.0,
+              "nombre": "Torre de refrigeración",
+              "p_nom_kw": 26.0,
+              "rendimiento_pct": null,
+              "tag": "PB-M-01",
+              "tag_emer": null,
+              "tipo": "MOTOR",
+              "tipo_linea": "Multipolar",
+              "zona": "PB"
+            }
+          ],
+          "compensacion": false,
+          "config_fases": "3F+N",
+          "diagrama": {
+            "h": 80.0,
+            "w": 200.0,
+            "x": 200.0,
+            "y": 460.0
+          },
+          "diferenciales": [],
+          "embarrado": {
+            "calcular": true,
+            "pintadas": false,
+            "pletinas_por_fase": 1,
+            "separacion_apoyos_cm": 25.0,
+            "separacion_pletinas_cm": 10.0,
+            "tcc_s": 0.5
+          },
+          "ke": 1.0,
+          "longitud_m": 10.0,
+          "nombre": "Cuadro de Distribución - Planta Baja",
+          "subcuadros": [],
+          "tag": "+CD-PB",
+          "tag_emer": null,
+          "tipo": "DIST. SEC.",
+          "tipo_linea": "Unipolar",
+          "trafo": "",
+          "zona": ""
+        }
+      ],
+      "tag": "+CGBT",
+      "tag_emer": "GE1",
+      "tipo": "GENERAL BT",
+      "tipo_linea": "Unipolar",
+      "trafo": "TR1",
+      "zona": ""
+    }
+  ],
+  "datos_generales": {
+    "cdt_max_alumbrado_pct": 4.5,
+    "cdt_max_otros_pct": 6.5,
+    "esquema_neutro": "TN-S",
+    "fotovoltaica": [
+      {
+        "cable": {
+          "aislamiento": "XLPE",
+          "apantallado": false,
+          "armado": false,
+          "canalizaciones": [
+            "ZANJA1"
+          ],
+          "f_agrupamiento": 1.0,
+          "libre_halogenos": true,
+          "metal": "Cu",
+          "metodo": "F",
+          "nivel": "0,6/1 kV",
+          "proteccion": "C",
+          "resistente_fuego": false,
+          "riesgo_incendio": false,
+          "temperatura": null
+        },
+        "config_fases": "3F+N",
+        "cuadro": "+CGBT",
+        "diagrama": {
+          "h": 72.0,
+          "w": 210.0,
+          "x": 270.0,
+          "y": -120.0
+        },
+        "longitud_m": 100.0,
+        "n_inversores": 3,
+        "nombre": "Fotovoltaica cubierta",
+        "p_inversor_kw": 30.0,
+        "p_pico_kwp": 100.0,
+        "tag": "FV1",
+        "tipo_linea": "Unipolar"
+      }
+    ],
+    "p_min_1f_3f_kw": 5.0,
+    "portada": {
+      "codigo_documento": "230XX-TBL-BTE-PE-0100-R1",
+      "comprobado": "XXXXXXXXXXXXXXXXXXXXXX",
+      "empresa": "INGENIERÍA XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "escrito": "XXXXXXXXXXXXXXXXXX",
+      "titulo": "LISTA DE CARGA",
+      "verificado": "Jesús Martínez García"
+    },
+    "prefijo_bateria": "CAP",
+    "resistencia_tierra_ohm": 20.0,
+    "scc_red_mva": 500.0,
+    "tablas_automaticas": true,
+    "tags_automaticos": true,
+    "tension_contacto_v": 50.0,
+    "tipos_carga": [
+      {
+        "cos_fijo": 0.95,
+        "descripcion": "ALUMBRADO DE EMERGENCIA",
+        "nombre": "AL. EMER.",
+        "prefijo": "AEM",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": null
+      },
+      {
+        "cos_fijo": 0.95,
+        "descripcion": "ALUMBRADO",
+        "nombre": "ALUMB.",
+        "prefijo": "AL",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": null
+      },
+      {
+        "cos_fijo": 0.9,
+        "descripcion": "CÁMARAS DE VIDEOVIGILANCIA",
+        "nombre": "CCTV",
+        "prefijo": "CCTV",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": null
+      },
+      {
+        "cos_fijo": 0.9,
+        "descripcion": "CENTRO DE PROCESAMIENTO DE DATOS",
+        "nombre": "CPD",
+        "prefijo": "CPD",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 1.0,
+        "descripcion": "GENERADOR FOTOVOLTAICO",
+        "nombre": "FOTOVOLT.",
+        "prefijo": "PV",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 0.85,
+        "descripcion": "TOMA DE FUERZA",
+        "nombre": "FUERZA",
+        "prefijo": "TF",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 0.85,
+        "descripcion": "GENERAL",
+        "nombre": "GENERAL",
+        "prefijo": "GEN",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": null,
+        "descripcion": "CLIMATIZACIÓN GENERAL (HVAC)",
+        "nombre": "HVAC",
+        "prefijo": "HVAC",
+        "rendimiento": 1,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 0.9,
+        "descripcion": "INSTRUMENTACIÓN Y CONTROL",
+        "nombre": "I&C",
+        "prefijo": "IC",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": null
+      },
+      {
+        "cos_fijo": 0.95,
+        "descripcion": "MOTOR CON VARIADOR DE FRECUENCIA",
+        "nombre": "M+VARIADOR",
+        "prefijo": "VAR",
+        "rendimiento": 2,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": null,
+        "descripcion": "MOTOR",
+        "nombre": "MOTOR",
+        "prefijo": "M",
+        "rendimiento": 1,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 0.85,
+        "descripcion": "PUESTOS DE TRABAJO OFICINAS",
+        "nombre": "PUESTO OF.",
+        "prefijo": "PT",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 1.0,
+        "descripcion": "PUNTO DE RECARGA VEHÍCULO ELÉCTRICO",
+        "nombre": "RECARGA VE",
+        "prefijo": "VE",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 1.0,
+        "descripcion": "RESERVA",
+        "nombre": "RESERVA",
+        "prefijo": "RES",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": null
+      },
+      {
+        "cos_fijo": 0.8,
+        "descripcion": "SPLIT",
+        "nombre": "SPLIT",
+        "prefijo": "SPL",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": 2.5
+      },
+      {
+        "cos_fijo": 0.85,
+        "descripcion": "SERVICIOS AUXILIARES",
+        "nombre": "SS.AA.",
+        "prefijo": "SSAA",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": null
+      },
+      {
+        "cos_fijo": 0.8,
+        "descripcion": "SUMINISTRO COMPLEMENTARIO",
+        "nombre": "SUM. COMP.",
+        "prefijo": "SUM",
+        "rendimiento": 0,
+        "seccion_min_al": null,
+        "seccion_min_cu": null
+      }
+    ],
+    "transformadores": [
+      {
+        "diagrama": {
+          "x": 55.0,
+          "y": -120.0
+        },
+        "n_paralelo": 1,
+        "s_adm_kva": 400.0,
+        "s_nom_kva": 400.0,
+        "tag": "TR1",
+        "u_sec_v": 400.0
+      }
+    ],
+    "zonas": [
+      {
+        "descripcion": "PLANTA SOTANO",
+        "tag": "PS"
+      },
+      {
+        "descripcion": "PLANTA BAJA",
+        "tag": "PB"
+      }
+    ]
+  },
+  "diagrama_flechas": {
+    "C:+CG-PS>C:+CA-PS": {
+      "codo": 300.0,
+      "frac_origen": 0.25,
+      "lado_destino": 3,
+      "lado_origen": 2
+    },
+    "C:+CG-PS>C:+CF-PS": {
+      "codo": 400.0,
+      "frac_origen": 0.25,
+      "lado_destino": 3,
+      "lado_origen": 2
+    },
+    "C:+CGBT>B:CAP-01": {
+      "codo": 610.0,
+      "lado_destino": 2,
+      "lado_origen": 1
+    },
+    "C:+CGBT>C:+CD-PB": {
+      "codo": 500.0,
+      "lado_destino": 3,
+      "lado_origen": 2
+    },
+    "C:+CGBT>C:+CF-P1": {
+      "codo": 300.0,
+      "lado_destino": 3,
+      "lado_origen": 2
+    },
+    "C:+CGBT>C:+CF-SOT": {
+      "codo": 200.0,
+      "lado_destino": 3,
+      "lado_origen": 2
+    },
+    "C:+CGBT>C:+CG-P1": {
+      "codo": 500.0,
+      "lado_destino": 3,
+      "lado_origen": 2
+    },
+    "C:+CGBT>C:+CG-PS": {
+      "codo": 200.0,
+      "lado_destino": 3,
+      "lado_origen": 2
+    },
+    "C:+CGBT>S:UPS1": {
+      "frac_origen": 0.25,
+      "lado_origen": 2
+    },
+    "C:CDS>S:UPS1": {
+      "lado_destino": 0,
+      "lado_origen": 2
+    },
+    "C:CGBT>C:+CF-SOT": {
+      "frac_origen": 0.75,
+      "lado_origen": 2
+    },
+    "C:CGBT>C:CDS": {
+      "frac_origen": 0.25,
+      "lado_origen": 2
+    },
+    "C:CGBT>C:CDS2": {
+      "codo": 490.0,
+      "lado_destino": 0,
+      "lado_origen": 1
+    },
+    "F:FV1>C:+CGBT": {
+      "codo": -0.0,
+      "frac_destino": 0.75,
+      "lado_destino": 0,
+      "lado_origen": 2
+    },
+    "F:FV1>C:CGBT": {
+      "frac_destino": 0.75,
+      "lado_destino": 0,
+      "lado_origen": 2
+    },
+    "G:GE1>C:+CGBT": {
+      "frac_destino": 0.25,
+      "lado_destino": 0,
+      "lado_origen": 2
+    },
+    "G:GE1>C:CGBT": {
+      "frac_destino": 0.25,
+      "lado_destino": 0,
+      "lado_origen": 2
+    },
+    "G:GE2>C:CGBT": {
+      "lado_destino": 3
+    },
+    "S:UPS1>C:CDS2": {
+      "lado_destino": 0
+    }
+  },
+  "equipos_emergencia": [
+    {
+      "cable": {
+        "aislamiento": "XLPE",
+        "apantallado": false,
+        "armado": false,
+        "canalizaciones": [
+          "ZANJA1"
+        ],
+        "f_agrupamiento": 1.0,
+        "libre_halogenos": true,
+        "metal": "Cu",
+        "metodo": "E",
+        "nivel": "0,6/1 kV",
+        "proteccion": "B",
+        "resistente_fuego": true,
+        "riesgo_incendio": false,
+        "temperatura": null
+      },
+      "consumo_l_h": 150.0,
+      "diagrama": {
+        "h": 72.0,
+        "w": 210.0,
+        "x": -180.0,
+        "y": -120.0
+      },
+      "eficiencia_pct": 99.0,
+      "forzar_trifasico": true,
+      "horas": 10.0,
+      "longitud_m": 50.0,
+      "nombre": "Grupo electrógeno",
+      "tag": "GE1",
+      "tipo": "G. ELEC.",
+      "tipo_linea": "Unipolar",
+      "v_deposito_incl_l": 1000.0
+    },
+    {
+      "cable": {
+        "aislamiento": "XLPE",
+        "apantallado": false,
+        "armado": false,
+        "canalizaciones": [],
+        "f_agrupamiento": 1.0,
+        "libre_halogenos": true,
+        "metal": "Cu",
+        "metodo": "E",
+        "nivel": "0,6/1 kV",
+        "proteccion": "C",
+        "resistente_fuego": false,
+        "riesgo_incendio": false,
+        "temperatura": null
+      },
+      "consumo_l_h": 0.0,
+      "cuadro_alimentacion": "+CGBT",
+      "diagrama": {
+        "h": 72.0,
+        "w": 245.0,
+        "x": -180.0,
+        "y": 170.0
+      },
+      "eficiencia_pct": 99.0,
+      "forzar_trifasico": false,
+      "horas": 1.0,
+      "longitud_m": 20.0,
+      "nombre": "SAI 1",
+      "tag": "UPS1",
+      "tipo": "UPS",
+      "tipo_linea": "Multipolar",
+      "v_deposito_incl_l": 0.0
+    }
+  ],
+  "formato": "lista-cargas",
+  "version": 1
+}
